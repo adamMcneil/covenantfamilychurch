@@ -48,14 +48,6 @@ In addition to his interest in architecture, which is also his profession, David
 
 ## Other Staff
 
-### Secretary
-
-<figure class="figure alignleft"><img src="/wp-content/uploads/2019/01/jeff-th.png" alt="" width="150" height="150" loading="lazy"></figure>
-
-Mr. Jeff Hamann holds a B.E.E. degree from Georgia Tech and is currently working towards an M.Div. degree from Whitefield Theological Seminary. He has a strong interest in biblical theology and Christian doctrine.
-
-Jeff helps us by coordinating our efforts, taking minutes, and encouraging support for missions. He and his wife Angie live in the country where they are raising their six children. Jeff works as an Oracle database administrator.
-
 ### Treasurer
 
 Mr. Carl Dorsch is our treasurer and has served as treasurer since 2023.
