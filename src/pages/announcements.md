@@ -1,59 +1,79 @@
 ---
 title: This Week at Covenant Family Church
 ---
-***11.8.26***
+***12.16.2026***
 
 Hello brothers and sisters,
 
-My sermon on Sunday morning will be on Revelation 8, “Fire from the Altar,” and my sermon in the evening will be on 2 Chronicles 14, “Asa’s Faith in Peace and War” The 10am lesson will be the first in a series on apologetics and false religions.
+My sermon this Sunday morning will be on Revelation 12, “The Woman’s Offspring and the Dragon,” and my sermon in the evening will be on Luke 2:1-21, “The Lord in the Manger.” The 10am lesson in the series on apologetics and false religions will be on Christianity and Islam, Part 2.
 
 **Recordings from Last Sunday**
 
-Lesson: [The Theology of Ulrich Zwingli](https://www.sermonaudio.com/sermons/112261115156)
+Lesson: [Christianity and Islam, Part 1](https://www.sermonaudio.com/sermons/121426232212216)
 
-Morning Sermon: [Who Are These, Clothed in White? (Revelation 7)](https://www.sermonaudio.com/sermons/1122611354636)
+Morning Sermon: [The Kingdom of Our Lord and of His Christ (Revelation 11:15-19)](https://www.sermonaudio.com/sermons/12142624734264)
 
-Evening Sermon: [As for Us, the Lord Is Our God (2 Chronicles 13)](https://www.sermonaudio.com/sermons/11226117413959)
+Evening Sermon: [Jehoshaphat and Ahab (2 Chronicles 18:1-19:3)](https://www.sermonaudio.com/sermons/12142637511319)
 
-**Blog Post**
+**Blog Posts**
 
-[What Is the Lord’s Supper?](https://www.forchristskingdom.com/2026/11/what-is-lords-supper.html)  
-In this installment on the blog, I explain question 96 of the Shorter Catechism, which asks, “What is the Lord’s Supper?” It answers, “The Lord’s supper is a sacrament, wherein, by giving and receiving bread and wine according to Christ’s appointment, his death is showed forth; and the worthy receivers are, not after a corporal and carnal manner, but by faith, made partakers of his body and blood, with all his benefits, to their spiritual nourishment and growth in grace.”
+[David Freeman (1901-1984) - OPC Missionary, Pastor, and Professor](https://www.forchristskingdom.com/2026/12/david-freeman-opc-missionary-pastor-and.html)
 
-**Midweek Meeting**
+In this blog post, I give a brief overview of the life of David Freeman, one of the founding ministers of the Orthodox Presbyterian Church.
 
-Our midweek meeting on Wednesdays is held at the Bringe home at 7:00 pm. Having finished the book we were working through, we will begin a new series this coming Wednesday: Christian Worldview, a video series by R.C. Sproul. We will watch and discuss a video lesson each week. Here is the description of the series: “Everyone has a worldview, a framework through which they interpret reality and answer life’s ultimate questions. Many people, however, are unaware of the view they embrace. In this series, Dr. R.C. Sproul examines some of today’s most popular worldviews and demonstrates that only the Christian worldview truly answers life’s most important questions.”
+[Let Earth Receive Her King!](https://www.forchristskingdom.com/2026/12/let-earth-receive-her-king.html)
 
-**Pilgrim Heritage Celebration**
+This blog post is adapted from the second half of my sermon last Sunday morning.
 
-Our annual Pilgrim Heritage Celebration will take place on the afternoon of Sunday, November 22nd. The speakers will be myself, Jeff Hamann, and E. Wesley Reynolds. Since this year is the 250th anniversary of American independence (1776), some of this year’s talks will connect the heritage of the Pilgrims and our country’s founding. I plan to speak about the reasons the Pilgrims had for establishing their colony, Jeff Hamann plans to speak about the founding fathers as dutiful sons, and Wesley Reynolds plans to speak about days of thanksgiving in the founding era. I have attached a flyer for the celebration below.
+**Congregational Meeting**
+
+Our annual congregational meeting is scheduled for January 31st (with February 7th as a backup date if needed). We will hear the regular reports (pastor, session, diaconal, treasurer, financial review), vote on approving the budget, as well as vote on augmenting the session.
+
+Regarding that last item, Elder Stahl and I have found that it would be better if we have at least another man on the session (while it has worked pretty well over the years, having only two members on the session is not normal and has its disadvantages). We would like to have more officers raised up from our congregation (see next item), but in the meantime, we have talked with Rev. Iain Wright about temporarily augmenting our session. Having him on the session would also help as we work on raising up more officers. He is originally from Scotland and is a retired OPC minister, having served for 27 years as the pastor of Covenant OPC in Orland Park, IL. The session feels like he would be a good fit for us, and I believe he is familiar to a few of you (for example, he was the Emersons’ pastor for a time when they lived in Illinois), but feel free to talk with us about him or let us know if you have any questions (or if you would like to talk to him before the meeting). The way this works, him augmenting the session requires the consent of the congregation (thus the vote at our meeting), and if it is ok with congregation, then we would ask the presbytery to appoint him as an augment at its spring meeting in March.
+
+**Officer Training**
+
+With a view to raising up more elders and deacons from our church, we will hold officer training in the coming year. Any men who are interested are welcome to come. The training will include doctrinal and practical instruction, and will probably include something like 30 sessions. It will meet on Saturdays at 8:00 am, and the first meeting will be on January 9th at the Stahl home. 
 
 **Morning Worship Details**
 
-Hymns and Psalms  
-Psalm #105D “When Israel to Egypt Came”  
-Hymn #243 “Praise the Savior Now and Ever”  
-Hymn #71 “Stand Up, O God, Be Present Now”  
-Psalm #11 “My Trust Is in the LORD”  
-Hymn #74 “God Is Working His Purpose Out”
+Hymn Leader &gt; Luke Hamann
 
-Bible Texts, Sermon:  
-Old Testament Reading: Psalm 18:1-19  
-New Testament Reading: Ephesians 6:10-24  
-Sermon: “Fire from the Altar” – Revelation 8
+Hymns and Psalms &gt; a capella
+
+Psalm #96AB “O Sing a New Song to the LORD” (the tune of Psalm 96A for the verses of 96A and 96B)
+
+Hymn #207 “Good Christian Men, Rejoice”
+
+Hymn #208 “O Come, All Ye Faithful”
+
+Hymn #211 “God Rest You Merry, Gentlemen”
+
+Hymn #203 “Hark! the Heralds Angles Sing”
+
+Announcements, Bible Texts, Sermon:  
+— Bruce Stahl &gt; Greeting and Announcements
+
+— Peter Bringe &gt; Old Testament Reading: Genesis 3
+
+— Peter Bringe &gt; New Testament Reading: Matthew 2
+
+— Peter Bringe &gt; “The Woman’s Offspring and the Dragon” - Revelation 12
 
 **Evening Worship Details**
 
-Hymns and Psalms  
-Hymn #369 “Shout, for the Blessed Jesus Reigns”  
-Hymn #61 “O God, No Longer Hold Thy Peace”  
-Psalm #76A “God the Lord Is Known in Judah”
+Hymns and Psalms
 
-Bible Texts, Sermon:  
-Old Testament Reading: Deuteronomy 12:1-14  
-New Testament Reading: TBA  
-Sermon: “Asa’s Faith in Peace and War” – 2 Chronicles 14
+Hymn #227 “On Christmas Night All Christians Sing”
 
-—
+Hymn #217 “All My Heart This Night Rejoices”
 
-Pastor Peter Bringe
+Hymn #224 “Go, Tell It on the Mountain”
+
+Bible Texts, Sermon:
+
+Old Testament Reading: Isaiah 9:2-7
+
+New Testament Reading: Philippians 2:1-11
+
+Sermon: “The Lord in the Manger” - Luke 2:1-21
