@@ -2,16 +2,21 @@
   { "label": "Home", "url": "/" },
   { "label": "Basics", "url": "/basics/", "children": [
     { "label": "Distinctives", "url": "/distinctives/" },
+    { "label": "Vision", "url": "/vision/" },
     { "label": "History", "url": "/history/" },
+    { "label": "Roots", "url": "/roots/" },
     { "label": "Leadership", "url": "/leadership/" },
     { "label": "Denomination", "url": "/affiliations/" }
   ]},
   { "label": "Beliefs", "url": "/beliefs/", "children": [
+    { "label": "Truth", "url": "/truth/" },
     { "label": "The Holy Bible", "url": "https://www.biblegateway.com/passage/?search=John+1&version=ESV" },
     { "label": "Westminster Standards", "url": "https://opc.org/confessions.html" },
     { "label": "Book of Church Order", "url": "https://opc.org/order.html" }
   ]},
-  { "label": "Sunday", "url": "/sunday/" },
+  { "label": "Sunday", "url": "/sunday/", "children": [
+    { "label": "Worship Livestream", "url": "/worship-livestream/" }
+  ]},
   { "label": "Announcements", "url": "/announcements/" },
   { "label": "Ministries", "url": "/ministries/", "children": [
     { "label": "Worship", "url": "/worship/" },
